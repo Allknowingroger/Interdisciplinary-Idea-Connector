@@ -1,0 +1,6 @@
+{
+  "name": "Interdisciplinary Idea Connector",
+  "description": "An application that uses AI to discover and visualize innovative connections between different fields of study.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

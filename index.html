@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Interdisciplinary Idea Connector</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div class="container" id="appContainer">
+        <header>
+            <h1 id="appHeader">Interdisciplinary Idea Connector</h1>
+            <p class="subtitle" id="appSubtitle">Discover innovative connections and syntheses between different fields of study.</p>
+        </header>
+
+        <main>
+            <div class="controls" id="controlsContainer">
+                <select id="field1" aria-label="First Field of Study">
+                    <!-- Options populated by script -->
+                </select>
+                <select id="field2" aria-label="Second Field of Study">
+                    <!-- Options populated by script -->
+                </select>
+            </div>
+
+            <div class="button-group" id="buttonGroup">
+                <button id="connectButton" disabled>Connect Ideas</button>
+                <button id="surpriseButton">Surprise Me!</button>
+            </div>
+
+            <section id="result" aria-live="polite">
+                <p>Please select two different fields to begin.</p>
+            </section>
+        </main>
+    </div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
